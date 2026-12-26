@@ -3,7 +3,7 @@
 
 package:
   name: r-zipcoder
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 60cb1e6ac82914a5e31eadd047de342a81e78f3fd3f6eb94db1f8b9ca5c0e271
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
